@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/AnshDogra/Leetcode/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnshDogra/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/AnshDogra/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
+| [3842-toggle-light-bulbs](https://github.com/AnshDogra/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/AnshDogra/Leetcode/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/AnshDogra/Leetcode/tree/master/0041-first-missing-positive) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AnshDogra/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/AnshDogra/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -134,4 +136,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AnshDogra/Leetcode/tree/master/0020-valid-parentheses) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/AnshDogra/Leetcode/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/AnshDogra/Leetcode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
